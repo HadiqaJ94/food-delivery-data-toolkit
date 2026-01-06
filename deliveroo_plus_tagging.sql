@@ -108,4 +108,5 @@ CASE WHEN is_free_delivery = 1 AND free_delivery_count >= 3
      THEN session_end_datetime ELSE NULL END AS current_subs_end_datetime
 
 
-FROM with_bounds;
+FROM with_bounds
+ORDER BY id_customer_synth, order_datetime_synth;
