@@ -20,3 +20,7 @@ project given on BigQuery database to tag customers as premium or not and if ord
 **4. Slack_api_project:** 
 
 Using slack API to send messages in slack channels, uploading images in slack channels and sending specific responses to messages containing specific keywords. 
+
+**5. NLP_information_retrieval:**
+
+Finding similar products using TF_IDF and Cosine similirity, finding out Levenshtein distance and document classification on a set of information.
