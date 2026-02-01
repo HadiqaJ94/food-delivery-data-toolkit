@@ -24,3 +24,7 @@ Using slack API to send messages in slack channels, uploading images in slack ch
 **5. NLP_information_retrieval:**
 
 Finding similar products using TF_IDF and Cosine similirity, finding out Levenshtein distance and document classification on a set of information.
+
+**6. streamlit_app:**
+
+Building a chatbot based on an LLM in a streamlit web app and chatting with documents. The readme of this project can be found inside its folder.
