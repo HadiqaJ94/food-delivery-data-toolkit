@@ -24,8 +24,12 @@ from slack_bolt.adapter.socket_mode import SocketModeHandler
 
 
 # For setting up the app and the bot using webclient
-slack_bot_token = "xoxb-10255318063361-10276575220657-QLJbLstnWxwivRH4aC13GVq3"
-slack_app_token = "xapp-1-A0A7MUJDZEZ-10259400598323-8e0165614c306b2776accd5de710ed5869d8e2a4b4527e6a6ce71faca4dbb179"
+# Tokens are read from environment variables. Never write them in the code.
+# Set them in your terminal before running the script:
+#   export SLACK_BOT_TOKEN="xoxb-..."   (Windows PowerShell: $env:SLACK_BOT_TOKEN="xoxb-...")
+#   export SLACK_APP_TOKEN="xapp-..."
+slack_bot_token = os.environ["SLACK_BOT_TOKEN"]
+slack_app_token = os.environ["SLACK_APP_TOKEN"]
 client = WebClient(token=slack_bot_token)
 app = App(token=slack_bot_token) # only for part3
 channel_id="C0A7YLMA5FA"
@@ -45,7 +49,7 @@ except SlackApiError as e:
 # Part 2 - Uploading files to a certain channel
 
 # Make sure to edit this path where you store your images folder for the project
-IMAGE_FOLDER = "D:\Design + Courses\Introduction to Data Science Course\Head of Data\Slack project\images"
+IMAGE_FOLDER = os.path.join(os.path.dirname(os.path.abspath(__file__)), "images")
 
 # Defining function to post all the images
 def part_2_upload_images():

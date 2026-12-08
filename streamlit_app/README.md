@@ -15,13 +15,13 @@
   - Create othello.txt (copy paste to the file)
   - On terminal to “read” the book in othello.txt / embedding model will convert chunks into vectors and store them into folder/ terminal command: python ingest.py
 
-- Run the app on terminal: streamlit run app.py
+- Run the app on terminal: streamlit run main_app.py
 
 —
 
 - for the two options: choosing hugging face for the sentence transformers
 
-- API Preference documentation for setting the app.py:
+- API Preference documentation for setting the main_app.py:
   - https://docs.streamlit.io/develop/api-reference
   - st.set_page_config: Sets the title of the browser tab
   - st.chat_input & st.chat_message: These create the chat interface (the text box and the bubbles)

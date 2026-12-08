@@ -1,0 +1,17 @@
+# Virtual environments
+venv/
+.venv/
+*_env/
+
+# Secrets
+.env
+
+# Generated vector database
+chroma_db/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
